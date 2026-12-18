@@ -1,0 +1,27 @@
+{
+  "name": "cuerelay",
+  "version": "0.1.0",
+  "description": "Retime existing SRT subtitles after cutting intervals from a video.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": "./src/index.js",
+  "bin": {
+    "cuerelay": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "files": [
+    "src/",
+    "examples/",
+    "docs/",
+    "CHANGELOG.md",
+    "RELEASE.md",
+    "CONTRIBUTING.md"
+  ],
+  "keywords": ["srt", "subtitles", "editing", "captions", "retime"]
+}
